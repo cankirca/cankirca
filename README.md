@@ -36,7 +36,7 @@ updates and needs no cooperation from anyone.
 
 ## Background
 
-Project lead at Hepsiburada. My earlier career took shape at companies including Apple, which
+Tech lead at Hepsiburada. My earlier career took shape at companies including Apple, which
 is where I learned how much of the work is judgement rather than code.
 
 I've spoken at **CloudFest** and **Big Tent** on accessibility and infrastructure.
@@ -60,6 +60,19 @@ done properly is an accessibility feature before it's a convenience.
 
 ---
 
+## Open-source contributions
+
+Most of my contributions go to other people's projects, usually as the person who actually uses
+them with a keyboard and a screen reader.
+
+| Project | What I did |
+| --- | --- |
+| **[mailflare](https://github.com/hieunc229/mailflare)** — email for teams, 5k+ stars | 24 merged pull requests: keyboard and screen-reader support (focus handling, landmarks, announced errors, WCAG AA contrast), correct Turkish translations, the password-reset email in the user's own language, and a series of bug fixes in the composer, folders and unread state. |
+| **[whmcs-dna](https://github.com/domainreseller/whmcs-dna)** — Domainnameapi registrar module for WHMCS | Fixed English typos and grammar in the registrar configuration labels. |
+| **[Home Assistant frontend](https://github.com/home-assistant/frontend)** | Reported a menu that could not be operated with a screen reader or keyboard. |
+
+---
+
 ## What I work with
 
 - **Accessibility** — WCAG 2.2, ARIA, screen-reader testing, remediating software you can't fork
@@ -69,15 +82,6 @@ done properly is an accessibility feature before it's a convenience.
 - **Home automation** — Home Assistant, local-first integrations
 
 ---
-
-<p align="center">
-  <img height="150"
-       src="https://github-readme-stats.vercel.app/api?username=cankirca&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-       alt="GitHub statistics for cankirca: stars, commits, pull requests, issues and contributions">
-  <img height="150"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=cankirca&layout=compact&theme=tokyonight&hide_border=true"
-       alt="Most-used languages for cankirca, led by PHP and Shell">
-</p>
 
 <p align="center">
   <i>Accessibility isn't a feature you add at the end. It decides whether the thing works at all.</i>
